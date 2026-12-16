@@ -1,1 +1,7 @@
-
+[
+  {"mssv": "001", "name": "TRƯƠNG ĐOÀN THẾ ANH", "class": "NMCNTT1"},
+  {"mssv": "002", "name": "Trần Thị B", "class": "NMCNTT1"},
+  {"mssv": "003", "name": "Lê Văn C", "class": "NMCNTT1"},
+  {"mssv": "004", "name": "Phạm Thị D", "class": "NMCNTT1"},
+  {"mssv": "005", "name": "Hoàng Văn E", "class": "NMCNTT1"}
+]
